@@ -1,5 +1,5 @@
 system:
-    configured_version: '0.12.1'
+    configured_version: '0.13.1'
     timezone: '__TIMEZONE__'
     card_enabled: __CARD_ENABLED__
     cal_enabled: __CAL_ENABLED__
