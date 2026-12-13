@@ -7,7 +7,7 @@ name = "Baïkal"
 description.en = "Lightweight CalDAV and CardDAV server"
 description.fr = "Serveur CalDAV et CardDAV léger"
 
-version = "0.13.0~ynh1"
+version = "0.13.1~ynh1"
 
 maintainers = ["salamandar"]
 
@@ -45,8 +45,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/sabre-io/Baikal/releases/download/0.13.0/baikal-0.13.0.zip"
-    sha256 = "81e74df123230e863f608d228fdd7b9a1a788f60b04d37e6973c302192e83f32"
+    url = "https://github.com/sabre-io/Baikal/releases/download/0.13.1/baikal-0.13.1.zip"
+    sha256 = "c24875733394dcf4f2f95bb18dac0e9eacc4392082e1960f08122c18304ccd56"
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "^baikal-.*\\.zip$"
 
